@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-28",
+ "as_of": "2026-11-29",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -3618,6 +3618,75 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-11-28"
+  },
+  {
+   "id": 155,
+   "title": "NVT – launches Reservoir, an RWA OTC secondary marketplace in Hong Kong",
+   "org": "NVT",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lat": 22.3193,
+   "lon": 114.1694,
+   "date": "2026-11",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Reservoir, an RWA OTC secondary marketplace in Hong Kong – via Bit2Me News",
+   "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pLUtCMVljSEljbzh6Zk4wUFptcW9VN1NTZUFhUkNDLU1aNzVwTmo2aHlEc3BBWUFuVkZWQzJsMzVkT0M0XzJ1aGFqM2V2Q01HMjdIdTVBM1VjaDVRcUhPNWlVQzh1MEYzNWs2OVR1cnZyeTExN3dXQUdjc0FFbFU?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-11-29"
+  },
+  {
+   "id": 156,
+   "title": "Chainlink – launches 24/7 pricing feeds for tokenized assets",
+   "org": "Chainlink",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "San Francisco",
+   "country": "US",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "date": "2026-11",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches 24/7 pricing feeds for tokenized assets – via Yahoo Finance",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaS1GclVQSHFTdVdkclB1blgzbHlNcEdFOEl1R2lFbmo1R1RMcVFTb0lReFJwQzRxSUg4RW5mU2dkdmw2VWhJQkJTa2lsWUVuQ29QeVlnOTBVeHJCck5YRTBpNmRHZDJjMVdZQjJlVTlSRVJnTEhHUXBMMUpad0RNYXNDM0xfMllwTjlsbXNQSEoxSVhhVXVMWXZ3aWU?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-11-29"
+  },
+  {
+   "id": 157,
+   "title": "UAE – taps nine tech firms to train 80,000 government employees in agentic AI",
+   "org": "UAE",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Public Sector & Research",
+   "status": "Announced",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "date": "2026-11",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Taps nine tech firms to train 80,000 government employees in agentic AI – via Crypto Briefing",
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wdVpLR2lDSUZHSlZHRms4RzJreF9yZ3ZVR25VaFowODJ3dWZ3WkFnY2NKR3hFems2SklwWTRzV20tZk5jVnBPUm91blN0cFQ3M1FDT3lORzYwVlRNMXlyZ0xqUFpwUS1WYnNtRW4xZS1MTVR2TkE?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-11-29"
   }
  ],
  "journals": [
