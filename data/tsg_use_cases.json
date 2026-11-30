@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -3687,6 +3687,144 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-11-29"
+  },
+  {
+   "id": 158,
+   "title": "Scintilla Network – launches $1 Billion Tokenized Real Estate Revenue Project in Dubai",
+   "org": "Scintilla Network",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Dubai",
+   "country": "AE",
+   "lat": 25.2048,
+   "lon": 55.2708,
+   "date": "2026-11",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches $1 Billion Tokenized Real Estate Revenue Project in Dubai – via FF News",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzY4akVPOVhZVThENmp1bTEtVDlSWlB6U3pTc2p0R1d4V21TcHZIbG1BaW5WbVdWMG1JZzRLOFk5dlBBRHVOZnVjLUhXMk95RzVUNEhkZXNxbnhUSnVBZDNnSDhkUURwLUJWa0c1RDRRNTNVODdKY3ZDV0s0QndNcHlDZHRBNDR0Y1o2cUZWbTJPZm9BX1JTWWZ2cllxalZQQVpKT0pFMlZULTR0SDYtVzVUWQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-11-30"
+  },
+  {
+   "id": 159,
+   "title": "Mirae Asset, Hana Securities plan – issue Korea’s first tokenized corporate bonds in February",
+   "org": "Mirae Asset / Hana Securities plan",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Seoul",
+   "country": "KR",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "date": "2026-11",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Issue Korea’s first tokenized corporate bonds in February – via KED Global",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yVXAtRzJDRGtrMTFxQmU5UmVHNXhCWVZ2NUw4S05keGh2a0F1M2J5YkVtQmlxVEowdElMeW5XMzk3QmMweFplVTRWOE5Ud0toRFRYYmZyckFMczkwMHFmSU5YTXNnRVR2MEM2R29R?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-11-30"
+  },
+  {
+   "id": 160,
+   "title": "France’s Commercial Paper Market Readies Tokenized – issues",
+   "org": "France’s Commercial Paper Market Readies Tokenized",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Paris",
+   "country": "FR",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "date": "2026-11",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Issues – via The Defiant",
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2tTRzhmbHRiSWdMc2hZSUN3dFFmMkptWF9PSGtUM1VzSGJtSmZTb0N0QXZDU1lubTJ5d3hiRm55NmpaVHJINW95UG1RbHp2MEk3VTJscnhRUEl6aFZvd3FWZ0hVUENnd2p0eEpEQWRIYlRtTVQ0VmtTUWJ5MWFwOHdBLWp3YW5XeGpQby1wbXBTRTk0bEhaVk9PMFFwWW5yNk5mVlVkWnN4Vzg?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-11-30"
+  },
+  {
+   "id": 161,
+   "title": "AWS – launches partner program for putting AI agents into production",
+   "org": "AWS",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.6062,
+   "lon": -122.3321,
+   "date": "2026-11",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches partner program for putting AI agents into production – via Superpower Daily",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUJlWEUtbTh6TUFIdDBkcnQ2MDhtdHpJSE5FZlVZTlZjaHlPMHpsUTBrRWUxXzZyTWxySjdfMmlfaE5RbVgzc0hXQ3FzbWNNX09DaWJaNWd5Q3U2TWl3MXpiYUpqajlWTmg2TVl4N0FVTjlOM0k0U3V1czZjMzc3blBUamwtRWtPakhoSzlHVHo4eXlqV0MxNlNtTHZqZ0l1RGc?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-11-30"
+  },
+  {
+   "id": 162,
+   "title": "Over 40% of OutSystems' India customers – deployed AI agents, says Country Head Vivek Ganesh",
+   "org": "Over 40% of OutSystems' India customers",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Mumbai",
+   "country": "IN",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "date": "2026-11",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Deployed AI agents, says Country Head Vivek Ganesh – via Fortune India",
+   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFp6WjJseGVDcGdLenctcHJtRk5QVVFfV1dzX3VNX0xvWGxOS014QVM1SlRJeC1TWXFFaWN2VVlza1I0VWVnTnhLNDctejU3bHJ6M3hWVzVJY3pDS0xSU3BrTG4wdEQ2MmlsTk9QOXpaOFBWa0QtVklaMDZubmxaUUVIWDVFeEFVdjhoRTlXWFA4NUFfYVpHczRIMV9tM2M2Qmp1OGRoeExsOUdSWVRZWnItS2ZVSUN2aEZrRk5UZHFsNHktSzRuQ0wwM2Z1c0VvNVJYR2NzdWkzQdIB5wFBVV95cUxORWxyU0hsSVYwWUd4M2l0cVB6aVMxN00yb3RiQnRPVGtXSnBnSzFwZWsyVURaRkhxSU5IbDVJQ1NtQVo3VG5qaU5vdjVudkRuQUVDbmlfa3U5Rk9weU5VNUgtenJaUXA0WHBDM01CbU9lWFAxTUY0RDcwY1RXY3U0c0d1cjZMY25KQUQ0NzdhUEN0LTRiODhqTmRPWjgwOUdJelNmOFVsdUc4eDUxckhPOHAzd3p6WHJzSEtvbTBISUdzdWhSQ0t0dVZ2NW5zdzFsN0VXWE1KYUVyTUU3dzR3RjF0NFZCTUE?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-11-30"
+  },
+  {
+   "id": 163,
+   "title": "Altimetrik – launches Healthcare AI Agents on Google Cloud Gemini",
+   "org": "Altimetrik",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Healthcare",
+   "status": "Production",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "date": "2026-11",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Healthcare AI Agents on Google Cloud Gemini – via Machine Maker",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFhELWJoUDI1N2lrRmwtZDZ3OE9yTm1seDI1S0VzeC1xZ3Q2ZzFCMV8xVnVjdFZDQnZMRTIzMDU1NlFQdzdzbzUyRlk1eWFaNFlPWmMxdnRCV2xsNVBTWHdsS0xWcW8zWTRSZVR5RmtEZ1dza0ZyTFBpdEhVRnd3b2M5Z1hqSGNrakN0eWV0N015RFc0RlIzdnh3QW5jQQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-11-30"
   }
  ],
  "journals": [
