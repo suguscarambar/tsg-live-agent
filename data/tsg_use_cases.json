@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -3825,6 +3825,122 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-11-30"
+  },
+  {
+   "id": 164,
+   "title": "SBI Solana Global – launch: What Japan's Tokenization Means for SOL",
+   "org": "SBI Solana Global",
+   "inst": null,
+   "tech": [
+    "RWA",
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Tokyo",
+   "country": "JP",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch: What Japan's Tokenization Means for SOL – via WEEX",
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWk5WQUMtUEoyNDVxYW1INFZBU0FaQlMxM3pIMHp1QnliYzNlTldHbzVuOE9vQ0VpN1VQRUhaa0ZkWUxjSGRKWjgxUnVFX0s0bHB1SjVSa250WXNON3ZiSmdTdTM0VV9qaUlJQUtlZDdPbVp1TVZSWTg1WGJ6bEEwWEhjSEZCUVhnajE0XzA3TERBczZUMlpBOFIyb3R3czQ5eHEzaHpORDV5b2FMNTg0bk0wdWhITjhRdzRIQldMbVV5dw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-01"
+  },
+  {
+   "id": 165,
+   "title": "UAE government – issues digital bond on Euroclear’s D-FMI",
+   "org": "UAE government",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Issues digital bond on Euroclear’s D-FMI – via Ledger Insights",
+   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUmNBOWIzSXhmeXBiSDBYR0psZUpyQ0Ztc0NXME1Ha0dzNFRBQ1NiZE1JSXREZm1kUzl4SGxmUS1vTF84OTY1NGFvT2JmeE8tNTBiWm54eDlMdzdqeVprNS0zaXhrUjhpOE4tWmRfQTFFMVE1cG9nUE1Qejk0U1lwbWZEdE1OU2h6ZkRRSXdsZw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-01"
+  },
+  {
+   "id": 166,
+   "title": "Harness – expands AWS Integrations for AI Agent Delivery and Governance",
+   "org": "Harness",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.6062,
+   "lon": -122.3321,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expands AWS Integrations for AI Agent Delivery and Governance – via Unite.AI",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2hyNlpCTk04TDRTQjlLY0plVEZFWFl5dDVhWXBQWHF5NlY4RHhhRFZmMll0ZlJzQjVTMnBpWWlILUdSQ0lpR19fRE1oRWFRUEc5NzRyYlNwWTBVYmFnaEZ6MFc2bFNFdFBfenZoeF9fbEUtX0ZDdlIyYVpfbHBZZ3h1YWg2dnk3UjVzS09DRDZrWXdvdFE?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-01"
+  },
+  {
+   "id": 167,
+   "title": "AWS and Nvidia – roll Out Vera Rubin Compute on EC2 as Cloud AI Race Heats Up",
+   "org": "AWS and Nvidia",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Santa Clara",
+   "country": "US",
+   "lat": 37.3541,
+   "lon": -121.9552,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Roll Out Vera Rubin Compute on EC2 as Cloud AI Race Heats Up – via BigGo Finance",
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CTUZGdjNxamlaZXRUZGtjUnVfdEFHaHdzR0twTTFuLVdjd3BVcFQwMWJrQVhKb1BzNTVwei1sbzFjRUZKUURJSldXdjhXNEYtS3NUeHk2Rm5UQjhPOWdYZ2RvYzVVRS1lVTQzQzQ2dTlTWVhSemc?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-01"
+  },
+  {
+   "id": 168,
+   "title": "UK’s ClearScore – roll Out AI Agents to Help Users Tap Credit",
+   "org": "UK’s ClearScore",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Roll Out AI Agents to Help Users Tap Credit – via Bloomberg",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ozcDkzeVYtR1k1MEZiMHFKb2kxVjdIT05obHhVT0tqSFFsQ3JGc0ticy1vN2VpOUFULVNvTEZ6ckVBUHBXMTJXMEZmMmpSb01FSS11MjFtTWtjaDRxS09JYnVCWXIzOWcxVWdHUk9KbEZDT2Z6dEFlSllTM1ZDRTQzc2pnWDdLcGd4ODVrb2Npai1YaWdnWnNqMDlNdDN1VUJhcDJwZ2dJSWdWWEpKdl9OOA?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-01"
   }
  ],
  "journals": [
