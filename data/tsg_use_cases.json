@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2026-12-03",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -3941,6 +3941,145 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-01"
+  },
+  {
+   "id": 169,
+   "title": "Securitize Stocks – launch Includes Apple Tokenized Equity With Dividend Rights",
+   "org": "Securitize Stocks",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Miami",
+   "country": "US",
+   "lat": 25.7617,
+   "lon": -80.1918,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch Includes Apple Tokenized Equity With Dividend Rights – via OneBullEx",
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUDVmZzVoUTlCOWF4SWhJaGFjMkFhc1NkYkZQTTM1RTl4NW1tbXdmSU9LNlBUU0s0U3pQLXRhN3JvSFhib3k4cDJ1U0pHVXAzR2ZYQm56T2JTcDZLMmVVTDE5bEUxaFp3a1Z6RFF5ZEtablJXaG1hVnU4SHJwLU8yZWtQR0FGZzJTZERmWDZoUXpfUHFhME1uZTdWcjR5R1VETWVhdFJiaDEtOXpfSTBrLVViWlBvVUgz?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-03"
+  },
+  {
+   "id": 170,
+   "title": "Korea Need Not Wait for Stablecoins – settle Tokenized Securities",
+   "org": "Korea Need Not Wait for Stablecoins",
+   "inst": null,
+   "tech": [
+    "RWA",
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Seoul",
+   "country": "KR",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Settle Tokenized Securities – via en.sedaily",
+   "source": "https://en.sedaily.com/news/2026/12/02/korea-need-not-wait-for-stablecoins-to-settle-tokenized",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-03"
+  },
+  {
+   "id": 171,
+   "title": "Artificio – introduces SAP AI Agent Readiness Program to Help Enterprises Move from AI Pilots to Production",
+   "org": "Artificio",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Pilot",
+   "city": "Walldorf",
+   "country": "DE",
+   "lat": 49.2933,
+   "lon": 8.6417,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Introduces SAP AI Agent Readiness Program to Help Enterprises Move from AI Pilots to Production – via Detroit Free Press",
+   "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcFhaQVhDRnZXWUt2Yl9lMkE2Ry0weFNIY1E4YlhpTzlKNWtTOUxJTmQ0RzM2MVRFQkNLeFIzeW1rUjRWV0JEOU1JQVlRT0oxQlpoQTVvY28yazVUSWZmbjdFdUdBX2ZWbkY3WldfRVZJcnFBcUpGd0ZKYXBwV0x3MnlaZjFxR0RJNmJKZW8xZFVoUVpGY3luZHdITTVDeTVNQTlXM2xlV3Jpc21HTTZESDhmc1I1X1VXRmh1VEJNVTVEckhQV25VRzdaZHVPODlJT2pfcUktdEttekc1WWhxTVNKOGJnX25ZMXZv?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-03"
+  },
+  {
+   "id": 172,
+   "title": "ServiceNow – expands AWS partnership for AI agent governance",
+   "org": "ServiceNow",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Santa Clara",
+   "country": "US",
+   "lat": 37.3541,
+   "lon": -121.9552,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expands AWS partnership for AI agent governance – via Verdict on MSN",
+   "source": "https://www.msn.com/en-us/technology/artificial-intelligence/servicenow-expands-aws-partnership-for-ai-agent-governance/ar-AA2iJEAL",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-03"
+  },
+  {
+   "id": 173,
+   "title": "Amazon – unveils Trainium3SR AI Chip Package to Accelerate AI Inference",
+   "org": "Amazon",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.6062,
+   "lon": -122.3321,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Unveils Trainium3SR AI Chip Package to Accelerate AI Inference – via lapaasvoice.com",
+   "source": "https://lapaasvoice.com/amazon-unveils-trainium3sr-ai-chip-package-to-accelerate-ai-inference/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-03"
+  },
+  {
+   "id": 174,
+   "title": "Microsoft – expands Azure Local for Disconnected AI and Industrial Data",
+   "org": "Microsoft",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Manufacturing",
+   "status": "Pilot",
+   "city": "Redmond",
+   "country": "US",
+   "lat": 47.674,
+   "lon": -122.1215,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expands Azure Local for Disconnected AI and Industrial Data – via Unite.AI",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZGdaMGNUa252VGQxWWktTG5GMU5pZjRQQTlNWHNMX0l3Qmo3UERJUXd5ekRvdjlPdUFwZkFpb014NXNCSXlDMXdtUmx4NV84Z1oxSVdfSU5tcWZ2a21iWG5aaVVOZnVHYU0ydzR4aTRTamxBa2RuTnF3YzJ6ZF9SWno5cC1CWjhNSW04Vk5RdmlUSlZsdkE?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-03"
   }
  ],
  "journals": [
