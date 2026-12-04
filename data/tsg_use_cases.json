@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -4080,6 +4080,144 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-03"
+  },
+  {
+   "id": 175,
+   "title": "Polygon – expands Open Money Stack to Coinbase’s Base for Cross-Border Payments",
+   "org": "Polygon",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "San Francisco",
+   "country": "US",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expands Open Money Stack to Coinbase’s Base for Cross-Border Payments – via cryptonews",
+   "source": "https://cryptonews.net/news/market/33847711/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-04"
+  },
+  {
+   "id": 176,
+   "title": "IBM and AWS – launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems",
+   "org": "IBM and AWS",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.6062,
+   "lon": -122.3321,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems – via Amazon Press Center",
+   "source": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-04"
+  },
+  {
+   "id": 177,
+   "title": "AWS – launches partner competency for agentic AI deployment",
+   "org": "AWS",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.6062,
+   "lon": -122.3321,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches partner competency for agentic AI deployment – via IT Brief UK",
+   "source": "https://itbrief.co.uk/story/aws-launches-partner-competency-for-agentic-ai-deployment",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-04"
+  },
+  {
+   "id": 178,
+   "title": "Tech Mahindra and Google Cloud – expand Agentic AI Capabilities Across Enterprises",
+   "org": "Tech Mahindra and Google Cloud",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expand Agentic AI Capabilities Across Enterprises – via konsulteer.com",
+   "source": "https://www.konsulteer.com/article/tech-mahindra-and-google-cloud-expand-agentic-ai-capabilities-across-enterprises",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-04"
+  },
+  {
+   "id": 179,
+   "title": "Rockwell & Nvidia – unveil offline AI agents for factories",
+   "org": "Rockwell & Nvidia",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Santa Clara",
+   "country": "US",
+   "lat": 37.3541,
+   "lon": -121.9552,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Unveil offline AI agents for factories – via SecurityBrief Australia",
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRWFDRUNTNmxzMmxURk9vYmZSV19pQW9nWmRKRTVaUk01NXJOU3FMaGpILWNyZUFNWjE2LXRYeS1UeXFiWUEwQzlWLThQZUpjZ2xBRWNRN0M1MlhzdHRuSm5DQ2RWYmJhOXpzZEpxRHBaSkg4eThwZk5UUGNzV1Q0SjFsNDBRc3NTSU9sanU0WVEyT28?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-04"
+  },
+  {
+   "id": 180,
+   "title": "Tencent Cloud – partners with Beyondsoft to Deliver End-to-End Cloud and AI Solutions for Enterprises",
+   "org": "Tencent Cloud",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Shenzhen",
+   "country": "CN",
+   "lat": 22.5431,
+   "lon": 114.0579,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Partners with Beyondsoft to Deliver End-to-End Cloud and AI Solutions for Enterprises – via The Malaysian Reserve",
+   "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVEhJVGRadjFUSm9BMEVqS2JUT3F4by1WMlpJU0hhemg2UGVLQndxbmsxTThQTEVwN1N4X210cWRxZmhqZjJMZjVjcmp1V0VHNmdNRVhoR1pwYjkxQlU0ZEYwTlpOMDhISWdmT0Z5eUlfUXlrcG1DdUE4WDN6ZVpHMy10VkFkek1UbS1oLXRYcGlyNVNUWjRyeWN2SDlfcU5UX1RIcTZNbXhPMTRtSExmU0pSWnM2Umw1MVJRWVd4RmtsV3pwcmNoclVXZk9CMVd3aHhvbTBtWUdTblhsbnFfQQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-04"
   }
  ],
  "journals": [
