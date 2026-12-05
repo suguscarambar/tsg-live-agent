@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -4218,6 +4218,76 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-04"
+  },
+  {
+   "id": 181,
+   "title": "Superstate – launches APRIME, a Tokenized Fund Dedicated to Apollo’s $35 Billion AMAPS Credit Program",
+   "org": "Superstate",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches APRIME, a Tokenized Fund Dedicated to Apollo’s $35 Billion AMAPS Credit Program – via HedgeCo.Net",
+   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRmVOTlBLZ3B5N01kX2w0LWNLZFBOZkFxLXhwSmpTd3doQ19XRkJ3M2EtRmVYd1RtcHZCRk5TRkp5ckcyNTF0UUV2aEo5clBEb3FiWE91blNVaFlYRW1FNEgwQm9IcG16c2o0QVFhSFdwMmJwTDdUcWpWcjRiX1Q5WEpVRVFkdWk0MnBiV0VkZGJERnR4MVRsRDJaOEp0VEFONGFkOUhZU1JkUGsyU1BlTW43UDRnTXhsVDVCN1VTaUhKYl9RMlhjakx1dF9jTEE?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-05"
+  },
+  {
+   "id": 182,
+   "title": "Rapidise – partners with Qualcomm to build edge AI surveillance in India",
+   "org": "Rapidise",
+   "inst": null,
+   "tech": [
+    "IoT",
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Mumbai",
+   "country": "IN",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Partners with Qualcomm to build edge AI surveillance in India – via electronics.economictimes.indiatimes.com",
+   "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX2lCZTVfMHpENTBMaTJhYTJZYWVWRGtabXMtWlFjV0NnQWJOd29fQm9rT0dYc3hTbkhQcnFtbDdMakI0SWliSWVYcVRpSmhkeUZoZkY5V0sybTlLS1B3akhaNnJDNExDNkphZ0lWdzd4YUV5QXNDQkZCZ0dVQ2RPa2p4R1hCN0lHaDh3bjFyS1c0SVFCWHc0elZobkluS2tOa2ZCQndzM2lvaGJRMVFnclVYM2swV245UjBfUDdKNzQzc3ZGbHpUVjB4bURfd05Qb2k2S1Nmbk4zQTNMTHI3ZzFR0gHnAUFVX3lxTFBfOTZtUTd2dnJGZkxfMW9LMkF5MkZFTDYtZUQ4ODMyOVVSb2ZiSjBaRDg3R2p2RlNhdy1nekprTnZGd3dNOEhRRlZEY1d0YzJHRVpvcWpnRnBFVURDY3gtZE9IOHRQZHk1V2puOVRGMkFIekF4UTZPb1pPTmpoMDJCLUgyTFo4OUNGX0JvTXcxY2ZlaHFIM3NWbWtlNHhPa2QtUXFnaVZ5d3lXdWdVSjlSenJIVVF1TGZVeTVYUmphSWlwbTlDbTVMUEZ2czI3c25nYkxfcWRudGkzX1BUNzVZRlpFNE9sYw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-05"
+  },
+  {
+   "id": 183,
+   "title": "Indian Railways – expands AI Checks for Trains and Tracks",
+   "org": "Indian Railways",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Mobility",
+   "status": "Announced",
+   "city": "Mumbai",
+   "country": "IN",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expands AI Checks for Trains and Tracks – via Urban Acres",
+   "source": "https://urbanacres.in/indian-railways-expands-ai-c-ua94478a25c8b94faa/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-05"
   }
  ],
  "journals": [
