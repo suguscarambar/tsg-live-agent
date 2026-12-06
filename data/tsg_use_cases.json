@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -4288,6 +4288,144 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-05"
+  },
+  {
+   "id": 184,
+   "title": "JPMorgan – expands JPM Coin to Ethereum, Challenging XRP’s Global Payment Role",
+   "org": "JPMorgan",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expands JPM Coin to Ethereum, Challenging XRP’s Global Payment Role – via Coinpaper",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUTNDb2UxUHV6TkxBRFlPRjZlVmJfSzZsVEV0b0NMWUNfbS1WN3hjN1J2TmprNUlzdEN3a2tJVFlxcmhJZklnaUJZT1BySzBXd09nUU5XUXhiRVhYRXB5OTBLZGpmM1RkTnJSR0hfNkdNR1AzX09lajRGMGZQTnExYzF0UTNGNFRvUTd2dmkyZWJ0VnNfc1BMYmVZVElvV0Qza1E?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-06"
+  },
+  {
+   "id": 185,
+   "title": "HSBC, J.P. Morgan, and Anchorage Digital – expand Tokenized Gold as Live Institutional Collateral",
+   "org": "HSBC / J.P. Morgan / and Anchorage Digital",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expand Tokenized Gold as Live Institutional Collateral – via thetechnews.com",
+   "source": "https://thetechnews.com/posts/hsbc-jpmorgan-anchorage-digital-expand-tokenized-gold-collateral",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-06"
+  },
+  {
+   "id": 186,
+   "title": "Visa and Mastercard – expand 24/7 USDC Settlement Pilots Across Solana and Ethereum Layer 2s",
+   "org": "Visa and Mastercard",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Cross-industry",
+   "status": "Pilot",
+   "city": "Purchase, NY",
+   "country": "US",
+   "lat": 41.0339,
+   "lon": -73.7629,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expand 24/7 USDC Settlement Pilots Across Solana and Ethereum Layer 2s – via thetechnews.com",
+   "source": "https://thetechnews.com/posts/visa-mastercard-expand-usdc-settlement-pilots-weekend-banking",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-06"
+  },
+  {
+   "id": 187,
+   "title": "AWS – issues Dedicated IDs to AI Agents, Delegating Work Without Handing Over Employee Credentials",
+   "org": "AWS",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.6062,
+   "lon": -122.3321,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Issues Dedicated IDs to AI Agents, Delegating Work Without Handing Over Employee Credentials – via BigGo Finance",
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRb1J4WmNNRGM0MVlkUmRoTm4wTDlwTkhzTHloWFdHVUVmTWNlQmVrUHFuTkJzc1d2ZWVYQnJoaDlCRzlrRnZ3dENrOTdHMVZXaXlPUTYyZDhQdG9GQkpwUDctdEtZeWR2NnV1WDhkbklpdDJ3aGc?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-06"
+  },
+  {
+   "id": 188,
+   "title": "AWS – debuts Mathematical Guardrails and Multi-Cloud Policing for AI Agents",
+   "org": "AWS",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Mobility",
+   "status": "Production",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.6062,
+   "lon": -122.3321,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Debuts Mathematical Guardrails and Multi-Cloud Policing for AI Agents – via thetechnews.com",
+   "source": "https://thetechnews.com/posts/aws-greenlight-continuum-autonomous-agent-security-reinvent",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-06"
+  },
+  {
+   "id": 189,
+   "title": "SG) – expands Digital Reach With Agentic AI Technology",
+   "org": "SG)",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7069,
+   "lon": -74.0113,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expands Digital Reach With Agentic AI Technology – via Kalkine Media",
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLW5nRTFvUDNvRDJZZEJZV1YxVDhULVZYb1YzcGQ1RmprVEpLdFRHVDlabWVNQWNueGpMbHZoSnZ2RENwdnhDVW16VC1qM3NhLTdkX2xkck1jMzQyWnVCUUR5TVExcjNpaVduVHh0bWpkNGo1czZIZ1RkSnBiX3g2NElKUHhPT0M3ZTkxd2JCUWhlb3NqRlUtdTlwYmlXTExpWVFMNHdpdjlRN042NEpB?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-06"
   }
  ],
  "journals": [
