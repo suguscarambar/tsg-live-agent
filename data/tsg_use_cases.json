@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -4426,6 +4426,99 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-06"
+  },
+  {
+   "id": 190,
+   "title": "Lloyds – launches blockchain wallet for tokenized deposits and money market funds",
+   "org": "Lloyds",
+   "inst": null,
+   "tech": [
+    "RWA",
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches blockchain wallet for tokenized deposits and money market funds – via The Block",
+   "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2dpXzlYTVRFTkI0YjUwd3RJdVNWWUlseXViWWpIZDh6QnEwNTFfMExhODZRNGhfZ1BYb18tUHpYeGNEZmQ5UnVuajJzcmNBWUVNYlBVVlozSjVDaldaNTNXVlc1d1FhRDB6dXVSMTB1cFFjTkdtUG03cHdHQTUtbG1rSEd6SnVEbnZxeTBGWlNSeFA5N0lYZWVSOG96bmdDVFpzZDV5TE51TV9VdmVPRHJfNWlxTld2T3Rsa2pqX3MxaXdVOXZCc3lvXzYzRlVa?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-07"
+  },
+  {
+   "id": 191,
+   "title": "Lloyds becomes first UK bank – launch private wallet on public blockchain",
+   "org": "Lloyds becomes first UK bank",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch private wallet on public blockchain – via Crypto News",
+   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbE8wQ242cHAybGJhMkdYS3hjU1pQaU9TT3ZsOHUtZFlSOEI5RzUtblVrdG55Y0ExR2R1TERWazlGVXNyZm5wOWhCeHFBSExibmJvcHBzYW1idzhmMVZpRkZQWC1WaDVrdlVpRUJBTjJvcHpMYkNiV0pFU3JLREUxOERZY0R1VHh5TkdVcTNqY2lvbkExMmxMOUF4MA?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-07"
+  },
+  {
+   "id": 192,
+   "title": "UK regulators – unveil 18-point tokenization roadmap for financial markets",
+   "org": "UK regulators",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Unveil 18-point tokenization roadmap for financial markets – via Crypto News",
+   "source": "https://crypto.news/uk-regulators-unveil-18-point-tokenization-roadmap-for-financial-markets/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-07"
+  },
+  {
+   "id": 193,
+   "title": "AWS – launches Greenlight and Ergo to Address Enterprise AI Agent Security and Costs",
+   "org": "AWS",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Seattle",
+   "country": "US",
+   "lat": 47.6062,
+   "lon": -122.3321,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Greenlight and Ergo to Address Enterprise AI Agent Security and Costs – via konsulteer.com",
+   "source": "https://www.konsulteer.com/article/aws-launches-greenlight-and-ergo-to-address-enterprise-ai-agent-security-and-costs",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-07"
   }
  ],
  "journals": [
