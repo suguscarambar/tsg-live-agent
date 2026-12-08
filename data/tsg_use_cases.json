@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -4519,6 +4519,121 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-07"
+  },
+  {
+   "id": 194,
+   "title": "DBS – launches tokenized physical gold for retail investors in Singapore",
+   "org": "DBS",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Singapore",
+   "country": "SG",
+   "lat": 1.3521,
+   "lon": 103.8198,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches tokenized physical gold for retail investors in Singapore – via Crypto News",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcGs2dUk5NkVKRVFSTnpWNHAtZjMyT1FjQUNObjcyci1KTURGZWcwNVZKQko1OVJya1BIXzJkUHRObjBKenRiYVZyMjBhYXJGWDh0RGV5WmJwTUJfZWZfOGg1UnlYcWJYeEt2Wml0UEF6Z2Rjb1FvODk4OTMwNFJpa1hKSDdUVXpQZUtQeTVrLUd2eGlaWEE?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-08"
+  },
+  {
+   "id": 195,
+   "title": "DTCC – launches Tokenization Service With 20 Financial Firms",
+   "org": "DTCC",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Tokenization Service With 20 Financial Firms – via CoinTrust",
+   "source": "https://www.cointrust.com/market-news/dtcc-launches-tokenization-service-with-20-financial-firms",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-08"
+  },
+  {
+   "id": 196,
+   "title": "Artificio – launches SAP AI Consulting Services to Help Enterprises Turn AI Strategy into Real Business Results",
+   "org": "Artificio",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Walldorf",
+   "country": "DE",
+   "lat": 49.2933,
+   "lon": 8.6417,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches SAP AI Consulting Services to Help Enterprises Turn AI Strategy into Real Business Results – via The Columbus Dispatch",
+   "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcHlpcW1HR1JQRkNRcnFPcDBUc0tzNnBEV3psYlZPMjIzanRqVC1KTDVBQTlRUmhaSEJKTmJ0cmJ3UkhWVEYzYTdMTEdNeFlSelZITDRRMmVYNmZEeTk2RFctbUhvUDdXMXhDOU1zUk56aGgxVWlabk9VZ1FsS21uMVRHb0JTWGNYaFJQTkZ2LXUyRTU1LTE0WmZLOWFrVDI4WW5GVDR6eHA1dzdEaE9tUE5RZWI1SW5jNWlONjdRNHYySkQzWU5oTlI0Z2tha3lOakQ3eFVNOEFwWGQyQ0J0cXVTR2EwVDg3UkJaSkVvN1BRTTU0?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-08"
+  },
+  {
+   "id": 197,
+   "title": "Singapore’s leading meal-prep company Nutrition Kitchen – goes live on aironauts®, greydigi’s Business AI operating…",
+   "org": "Singapore’s leading meal-prep company Nutrition Kitchen",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Singapore",
+   "country": "SG",
+   "lat": 1.3521,
+   "lon": 103.8198,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Goes live on aironauts®, greydigi’s Business AI operating system – via laotiantimes",
+   "source": "https://laotiantimes.com/2026/12/08/singapores-leading-meal-prep-company-nutrition-kitchen-goes-live-on-aironauts-greydigis-business-ai-operating-system/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-08"
+  },
+  {
+   "id": 198,
+   "title": "TITAN Group – taps Infosys for Companywide AI and Digital Capability Hub",
+   "org": "TITAN Group",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Bengaluru",
+   "country": "IN",
+   "lat": 12.9716,
+   "lon": 77.5946,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Taps Infosys for Companywide AI and Digital Capability Hub – via Unite.AI",
+   "source": "https://www.unite.ai/titan-group-taps-infosys-for-companywide-ai-and-digital-capability-hub/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-08"
   }
  ],
  "journals": [
