@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -4634,6 +4634,144 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-08"
+  },
+  {
+   "id": 199,
+   "title": "Cboe – teams Up With Ondo Finance to Explore Tokenization Push",
+   "org": "Cboe",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Teams Up With Ondo Finance to Explore Tokenization Push – via Bloomberg",
+   "source": "https://www.bloomberg.com/news/articles/2026-12-09/cboe-teams-up-with-ondo-finance-to-explore-tokenization-push",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-09"
+  },
+  {
+   "id": 200,
+   "title": "ADX and Grayscale – launch Abu Dhabi’s First Bitcoin and Ethereum Exchange Traded Funds",
+   "org": "ADX and Grayscale",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch Abu Dhabi’s First Bitcoin and Ethereum Exchange Traded Funds – via Markets Insider",
+   "source": "https://markets.businessinsider.com/news-release/2026/12/09/3418121/0/en/adx-and-grayscale-launch-abu-dhabi-s-first-bitcoin-and-ethereum-exchange-traded-funds-g6nvye",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-09"
+  },
+  {
+   "id": 201,
+   "title": "Ripple – taps Corporate Treasuries, Stablecoins as BNY Weighs XRP Ledger Role",
+   "org": "Ripple",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "San Francisco",
+   "country": "US",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Taps Corporate Treasuries, Stablecoins as BNY Weighs XRP Ledger Role – via finance.biggo",
+   "source": "https://finance.biggo.com/news/0868447b-6c5c-41be-8963-5dded285a182",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-09"
+  },
+  {
+   "id": 202,
+   "title": "MetaMask MoonPay – launch Stablecoin Payroll Bank Transfers In US Brazil December 2026",
+   "org": "MetaMask MoonPay",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Sao Paulo",
+   "country": "BR",
+   "lat": -23.5505,
+   "lon": -46.6333,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch Stablecoin Payroll Bank Transfers In US Brazil December 2026 – via OneBullEx",
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU2xrXzZ0NWJLNUp4eUFDdUtYN3pORmszREE3Q3c5WDQtS2RmQjA1SURYM2kweDh4R1BLUEF2YlRna0hUSmpuQXFnckdMNlpMRElEOVlUTHhERFFLc21hQ2FiV21GcDdkUGhwY0szOTRkZnNyZzYtYkVsQnBfazhodlVEMnVQbzZUY0dhMy0zS3drUGVNcm1DcHBFaWo2ZExIZ3ZXTWRkMWswQkEwNTdUbTQ5NWJFLUlxazUteHFhUDdWZw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-09"
+  },
+  {
+   "id": 203,
+   "title": "Solana backs Tether aid – pilot that could reach 1 million people",
+   "org": "Solana backs Tether aid",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Cross-industry",
+   "status": "Pilot",
+   "city": "San Salvador",
+   "country": "SV",
+   "lat": 8.9824,
+   "lon": -79.5199,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Pilot that could reach 1 million people – via Crypto News",
+   "source": "https://crypto.news/solana-fase-stablecoin-aid/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-09"
+  },
+  {
+   "id": 204,
+   "title": "Titan – partners with Infosys to roll out AI, with a targeted €100 million in gains by 2029",
+   "org": "Titan",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Bengaluru",
+   "country": "IN",
+   "lat": 12.9716,
+   "lon": 77.5946,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Partners with Infosys to roll out AI, with a targeted €100 million in gains by 2029 – via Idéal Investisseur",
+   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVlVpWHJEWEh0WExMakdVTThNc29BakxDMnFESEgzdnh2OFVWc0FRV3ZJMnY2dHh5elpEek1zMzVjSEJWZFpoaHZSTE9rdG15TUtzclpMdHA1WTNvc3hmZ2xPYlpTUmh2VjR5NGp4UklMRW13WnFyT0tLM2ZGZUJHTkFlaDl2cE9aeTk2TThjOEFLNmRzTzFPZDQ1MG8tUzg3TUJKY0o0bXRtUklXZUxUZjRHWnFLOEJrd1VjelRwT1hlWXpiVlZmb3BnZmJXOFZydGdacjNudWhJS3Z2SXIxUmdfaw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-09"
   }
  ],
  "journals": [
