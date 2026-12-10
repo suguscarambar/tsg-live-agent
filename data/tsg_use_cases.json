@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -4772,6 +4772,144 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-09"
+  },
+  {
+   "id": 205,
+   "title": "BlackRock's Tokenized BUIDL Fund – goes Live On Abu Dhabi's ADI Chain",
+   "org": "BlackRock's Tokenized BUIDL Fund",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Goes Live On Abu Dhabi's ADI Chain – via Forbes Middle East",
+   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHpwNWdNV2lVS2ZKcFpSb054S3Nwa3BXTDlxZ3VLVXFZVDBJekpDOUxETllTdHl1UmZQN21nSVJzcFRna2ctUWNmQ290VjE3X2gxNDVaNGR5YUdUekt2MGFrMlVBbGJyZjdkMXhkTFI1UGU1YlNiaGdzNHpVQW1FcnNSZXh4NkdONUdJamlzaDR2XzlGbmRPeS00UXhoUzFMcS16NjcwX0ZjbDZZbjZRMllHeHU4bnMzWUV1U0RDUVlXbE5ROGc?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-10"
+  },
+  {
+   "id": 206,
+   "title": "MUFG – issues Record 34.1B Yen Property Token on Avalanche Rails",
+   "org": "MUFG",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Real Estate",
+   "status": "Production",
+   "city": "Tokyo",
+   "country": "JP",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Issues Record 34.1B Yen Property Token on Avalanche Rails – via cryptonews",
+   "source": "https://cryptonews.net/news/blockchain/33879069/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-10"
+  },
+  {
+   "id": 207,
+   "title": "Everdawn Labs – unveils TENET: The $124B Network Unifying Tether Liquidity Across Blockchains",
+   "org": "Everdawn Labs",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "San Salvador",
+   "country": "SV",
+   "lat": 8.9824,
+   "lon": -79.5199,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Unveils TENET: The $124B Network Unifying Tether Liquidity Across Blockchains – via FF News",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDFyQTBlNXROUGdGd05zQmtQZ3hENlNJYmg1RWN5ek5xNHFvUGNadGlWbzBRd094TXhNWG9tRnhGUzU2MS1fZUVaR1FtZk8wZzB2Z3o5UVlNbnc1cW1IVWdSRkxST29FZ1FnRVUxY2VFWC0tRFE3UTR0b0tWNlI4S1pFcGNQdHE0VUZZM1NCRms5STdZeG5SdDQ3U3pZcXRlV3NxRXRxNDZUMU1YS3Z6R1p6RQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-10"
+  },
+  {
+   "id": 208,
+   "title": "Scale AI – partners with Google Cloud to build and evaluate business AI agents",
+   "org": "Scale AI",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Partners with Google Cloud to build and evaluate business AI agents – via Superpower Daily",
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkY4bTltbDVtSkcxQ1ZGZkpvaTRGSjV0RUZ3cTFtaUx6NTZpR0RvZm9MS2NBWDV0WHB4ZmkzWlQ0UXFSNXk4TEYwOEwtUkJjNkozQVEyb0ZjdGdEdklqTThERXN3MkNhZXpWdzhVd3ZCcU45dzA1VWhjbmRBYWJscWpMUnlqc2YxN3RSeDk1SElBdVRtZk03a0xvT08teVRCel9ZaUMzZWxfMXhvYzFz?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-10"
+  },
+  {
+   "id": 209,
+   "title": "Telcos can build revenue streams – expand offerings with agentic AI: Accenture’s Berjesh Chawla",
+   "org": "Telcos can build revenue streams",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Dublin",
+   "country": "IE",
+   "lat": 53.3498,
+   "lon": -6.2603,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expand offerings with agentic AI: Accenture’s Berjesh Chawla – via ET Telecom",
+   "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY2VTbHBGUnRLTlpzbnV6bjBidnJ2TFZUaXRDNWNLVlgzai0yc3RBVWlsWkY2N0QxaDN5Z1Z5aFp6dXdVb2FPWGtMd0tFZmtkOFREUzNPVXhOMjlUWnBaM0M1YTQ1VUtzYWZCdE02Q1VvUkIzS1QtRXlNMjdFbzVDUm8wajQtLUtqQ1RFblZvSVF6NVRLMWk3T20xOUswUG5XdDlOcDhCS2RyNXZWWXpKS0lDeWlqdmw4LVBrUzJXd1EyV2xzV1U4SlhZMjJ3ZFdZWHV4SDFqOXRsVGtETGhaeVpVRWhLVVJtcUZEYmt6ZWd0NEhoaTM5YkdaWmtuQ0oy0gGGAkFVX3lxTE9JUmJURC16WGNHckdzNUN0dnhNUUg5XzhZSlVqT0ctRFl6em5IQzZVZnZXOW1KanM0UEdJRGhxc25wbi1xVlR1c2tZVE1DOHlDWDVxQzVkdUFBNXZXbFB1RHBMcmlsdFJXNFZlUzZTRGZvcmlIMXdGa04yeGNONzRXM2FmMDZmT0dhSUNqN0hQUmFwSHlvbWNFaUV6SFJCS1lGQWRSNTUyYVF0UThoN0ZCYmRoMWQ5TUNQakx4TVBTRVJNLVlUdmhlMnNBMjZIRjNYajJhS0EzeGNwbE1iMzBRQkdBcTE2cmV0ajlsbkFjeFVGSWlndkhBeUN4NjJ5MVpyQjJMS2c?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-10"
+  },
+  {
+   "id": 210,
+   "title": "Samsung – deploys AI RAN Networks at Korean Industrial Sites to Support Physical AI & AI-Native 6G",
+   "org": "Samsung",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Manufacturing",
+   "status": "Pilot",
+   "city": "Suwon",
+   "country": "KR",
+   "lat": 37.2636,
+   "lon": 127.0286,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Deploys AI RAN Networks at Korean Industrial Sites to Support Physical AI & AI-Native 6G – via The Fast Mode",
+   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYVdlNnQ5eU1zV1R0MUoycnZVdzJRcnNWNURxV2lYQUViVkZRZ0Q0X2lCOW9EanVQajFOUzgzc3Vfc195Y0VMMGdzcHN1UUtrZm82UHZPdTFFTTdZY0xYOUliZ3pTcUhGektxM1EtRlY3TW1XdDd6WDJQazFXU0g4MjJFX2lOdlhsYTJ6Z090Mk4wQS1vcnVZd0JwWHFoRXpQX1huR184V3FFc0JsYU9TUUhPZTJlamlVSnQ0QWs1VVVOd1k5TU0wdl9NS0VacHpHVjM4VVlJc3F5X3lxbElKT3lrdw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-10"
   }
  ],
  "journals": [
