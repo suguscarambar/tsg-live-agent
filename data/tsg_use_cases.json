@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -4910,6 +4910,121 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-10"
+  },
+  {
+   "id": 211,
+   "title": "AMINA – launches tokenised fund platform for eligible clients",
+   "org": "AMINA",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Zug",
+   "country": "CH",
+   "lat": 47.1662,
+   "lon": 8.5155,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches tokenised fund platform for eligible clients – via CFOtech Asia",
+   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXlHa2lBZWtON1RtQ2lQSU1oLVdpcDduWUNrbjZLSUJpYWtIbG15T3EtamNnYmNrRF9aT25mZmF1bmRuZ1ZOUWcwUDdhSTR6QVd2Q1JZRV84eGtBdXl4QzJaYXducWRtYnJPNmhmWGp4dG11NVhrRUllbVJ1Z2FRZDVlRkZKYlh4ckRjT19pUQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-11"
+  },
+  {
+   "id": 212,
+   "title": "Nasdaq, Cboe Race – launch Tokenized Securities by Q2 2027",
+   "org": "Nasdaq / Cboe Race",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch Tokenized Securities by Q2 2027 – via The Tech Buzz",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQURlZUpuZGNGN3hVSVRxWmNBWGxHZjJWRnZ4QUJINjVkSndtQXpXajhDRUIwWHM4MlFQUmFUb2lNdjRCdmktZVdMOW9uWi1oTDVna21oeEpYVC1oako2aXIxa0owLUVZOUFQWXRCUUtSMWQ1OWZrbDUxcmY1YU9qVnRhck1QOF9pbXU2WkY5VE9vUUpSUXc?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-11"
+  },
+  {
+   "id": 213,
+   "title": "UAE Dirham Stablecoin DDSC – taps Chainlink to Check Its Reserves",
+   "org": "UAE Dirham Stablecoin DDSC",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Taps Chainlink to Check Its Reserves – via Blockonomi",
+   "source": "https://blockonomi.com/uae-dirham-stablecoin-ddsc-taps-chainlink-to-check-its-reserves/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-11"
+  },
+  {
+   "id": 214,
+   "title": "Huawei Cloud – launches AI Agent Platforms in APAC",
+   "org": "Huawei Cloud",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Shenzhen",
+   "country": "CN",
+   "lat": 22.5431,
+   "lon": 114.0579,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches AI Agent Platforms in APAC – via FintechNewsSG",
+   "source": "https://fintechnews.sg/143804/ai/huawei-cloud-agentarts-ai-agents-apac-singapore/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-11"
+  },
+  {
+   "id": 215,
+   "title": "Huawei Cloud – roll out new AI agents in APAC",
+   "org": "Huawei Cloud",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Shenzhen",
+   "country": "CN",
+   "lat": 22.5431,
+   "lon": 114.0579,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Roll out new AI agents in APAC – via Tech Wire Asia",
+   "source": "https://techwireasia.com/2026/12/huawei-cloud-enterprise-ai-agent-adoption-apac/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-11"
   }
  ],
  "journals": [
