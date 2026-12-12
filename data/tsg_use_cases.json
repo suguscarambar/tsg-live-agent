@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -5025,6 +5025,52 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-11"
+  },
+  {
+   "id": 216,
+   "title": "Broadridge and LSEG Link Platforms – expand Onchain Repo Markets",
+   "org": "Broadridge and LSEG Link Platforms",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expand Onchain Repo Markets – via CoinTrust",
+   "source": "https://www.cointrust.com/market-news/broadridge-and-lseg-link-platforms-to-expand-onchain-repo-markets",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-12"
+  },
+  {
+   "id": 217,
+   "title": "Etisalat UAE – partners with Canadian University Dubai to advance AI research and tech talent",
+   "org": "Etisalat UAE",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Public Sector & Research",
+   "status": "Announced",
+   "city": "Toronto",
+   "country": "CA",
+   "lat": 43.6532,
+   "lon": -79.3832,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Partners with Canadian University Dubai to advance AI research and tech talent – via Telecompaper",
+   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOEFHQjBKZ09QSmUtNG5Dck8tQzFYSFhBQlZ3WnRPQmk0NXFIVmlja2lKYmJfMzBic1pwcl9TOGx0dFUwMHlSSjZTTGlzNUl0a2pYZC1OdTlsRllablhzdjdjcHU1RG1JejZDbVpEVldLaXE5UlB3ZFF4MTJxcVU1cm56cjJOdWRJTGdMeGhHdDZlVXRnZEFzTFoyWW5qRDA3eENDaHFBS2xBZEF3YVZLakJqbERMWXI4RUVuQ1JPcXVwOVJMZ2ZkYVRRWHZzYnM?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-12"
   }
  ],
  "journals": [
