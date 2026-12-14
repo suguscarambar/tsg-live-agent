@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13",
+ "as_of": "2026-12-14",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -5187,6 +5187,144 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-13"
+  },
+  {
+   "id": 223,
+   "title": "Hanwha – taps Ondo to Explore Tokenizing Its Funds",
+   "org": "Hanwha",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Taps Ondo to Explore Tokenizing Its Funds – via The Defiant",
+   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdm01Vy1YZmFNLWdZNDlteFNtRDZmN0E0NV9SczN1SFotdkdFeWZ3dHFLMTFBSE9Xei12T3p6bl9GNXY4M1dPMGZWVHgxckJ2VC1ySFZVem5MZ0pvUUV0RTByREhueVJEVUxlNVB3dTI1MmxIUjlBVXJlZ1J1UEdCWkN1Vk91Ujk2NmFkczgtenJoTlBla3VSVHUtYzB3LWc?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-14"
+  },
+  {
+   "id": 224,
+   "title": "Italy’s CDP – issues €100 Million Digital Green Bond on Polygon Blockchain",
+   "org": "Italy’s CDP",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "",
+   "country": "IT",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Issues €100 Million Digital Green Bond on Polygon Blockchain – via Serrari Group",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGUzWHJQbUZiN3FFZHRlVTdrTk14YmZWZXdxUXFnRmVtanBHT0FnWmhIOF8wNmo3aS13NVA5dy1vblcwMFRYOExTZEVUZk9uM3J5a2JSb25rMURSTm9nNDB5emxuQUpfaW1CYjN3NkZyT3dBZmFVb2RramdJUFVoQl9ITHdnaGlfd25GOUVObW96Q2dSczR1Q2FzX2I?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-14"
+  },
+  {
+   "id": 225,
+   "title": "Bottomline Pay – partners With Chainlink to Bring Onchain Settlement to More Than 600 Banks",
+   "org": "Bottomline Pay",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "San Francisco",
+   "country": "US",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Partners With Chainlink to Bring Onchain Settlement to More Than 600 Banks – via Hokanews",
+   "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcEVCOEpwUkZFRXc2cmpZcF9UeHFacEdZbi1sbFVSQnVxTnlyYTNQZU8tNmU2YWdJSDJJYkpLZVBkekQxNFdrQUhMZFZOaGVsazlSTzdzVVBhaXREalJ3TkgyMjQzY0JEdVc4VHlEUDZJMHJoZWp1V2U0RUtxejkzZ2xR?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-14"
+  },
+  {
+   "id": 226,
+   "title": "South Korea’s K Bank – taps Japan’s SBI for Yen Stablecoin Transfer Tests",
+   "org": "South Korea’s K Bank",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Pilot",
+   "city": "Tokyo",
+   "country": "JP",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Taps Japan’s SBI for Yen Stablecoin Transfer Tests – via Yahoo Finance",
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMkJiZWhYTi04Nk02N1ZLX0VFTlBNdXo0eFhJVTRwNDN1UkMtR3dKOENhbTB6UmZuZE9lcGFueEp4M0hkWDJoNkNtX21hbGN3VlU4X1ZKTlk1SEFILWx5eWxmWnE1TEV0SG5oUUVYMGRVZkZKekVJa3lLc2pkWEhjNjdYaUx1SnpkSklTWkYxR3Nldw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-14"
+  },
+  {
+   "id": 227,
+   "title": "Huawei Cloud LATAM Spark 2026 – unveils agentic cloud product portfolio to accelerate production-scale AI across…",
+   "org": "Huawei Cloud LATAM Spark 2026",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Shenzhen",
+   "country": "CN",
+   "lat": 22.5431,
+   "lon": 114.0579,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Unveils agentic cloud product portfolio to accelerate production-scale AI across Latin America – via Data Center Dynamics",
+   "source": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPOWpWRDRwak1QaDAzVkZBbi1oUzhxdlVSVHpnS3ZDYWQ5NTk3MC1HVFZxQkxabnExRXZnRlpEcXJCRklLUkYtTmZYcWE3eGRwYmtmNndvcTc1NjAtN0V5QTJQV3NZV2ZDdm5FU0pxdkxZZjFxb0I0dlVfSWJTYnBmS0FjRFpHcDJHa213Y0ZhQ0NBZ0JzSGdrUkNXWG9lNlhtdk11eGhrejcxNGdZRzNkTVlOaGFPWmlkS25xZU02czdnUU5SV1IyNU0xald6eVQzcG8zOHQtZVlSWmxHMGFlN1JxaENqVFp5Vm1jb0ZFNFdpNW5Bdlh6aXZJdW1YNmpoNDUteU1GZw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-14"
+  },
+  {
+   "id": 228,
+   "title": "South Korea – unveils Free Nationwide AI Services Using Domestic Models",
+   "org": "South Korea",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Seoul",
+   "country": "KR",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Unveils Free Nationwide AI Services Using Domestic Models – via Securities.io",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTE4b1pndk9rY2pNUFA3ZGlqZE5kd0J0SkJyb04tOUlfb0RiUkN5dGVFS0U5c2FJTnVYWWI1dzA4QzJCVS1LOFRZY1NaLUZRclBkS293RkY2ZlV0d2h5cW84QkJaZlNjVEcteVphLWJOU0hVcUkwVnd4TEllaHhPcWpUa2Z0ZFJEN1lPOGZ4ZzVVX21Idm9ISzhMN1A?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-14"
   }
  ],
  "journals": [
