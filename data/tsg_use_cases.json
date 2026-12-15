@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -5325,6 +5325,144 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-14"
+  },
+  {
+   "id": 229,
+   "title": "Wholesale CBDC – goes Live for Hong Kong Derivatives Margin",
+   "org": "Wholesale CBDC",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lat": 22.3193,
+   "lon": 114.1694,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Goes Live for Hong Kong Derivatives Margin – via CoinMarketCap",
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDd3Q2VEUUR4QW9hSXR5SXFBNzYtbHZmNGhHT2VjQV8tSXcxR0Y4ZEFHdU5XcnBRRmlxOE04UnlVbUVGdHItblNOY1ExTWxyVzk5LVZ0WEc0WWxCQnJxR1NPR2ZuaksxcGg3S1JIUnZkZHNBMDc4U2xOeDJzWWl1UXFIQU5EalkyRjRtcm1mN0xPNkxt?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-15"
+  },
+  {
+   "id": 230,
+   "title": "Google – launches Gemini AI assistant to handle emails and errands",
+   "org": "Google",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Gemini AI assistant to handle emails and errands – via ET CIO",
+   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRTdqNGdiLVU1VWpQdWhaTUdDdmYybi1KWGhyZkMwUU5EZ3ZjazJ6YmlxaHdOOEYxZlZkdGYzVUM1VFBpdGFyTzQ2RTdJYXJCQm9ydzBmaFdiRklzY3Q0UmRibHZVdEFaSGh1b2FrNmVXdlJWbEVMNFBEUF9zcGJCTWluZFpyX2RqS0pEZFlVQnZ6RXJFdy1ESHgwVjQwVk5yaHZzU1pjQUdlZ0RHd2ViSHlzcjNVbjZBTjNMVl9JOHdyU1BSa29kZzBEY0pTWHdKZ2RYZkJZUGt1MDRO0gHiAUFVX3lxTE5xRnVfNTdvVEV4RlJXUFZQaEg4Q0JjbE50LTJtcUJ0eHRyQllFMndHYkpxVW10UUpYNkE5ZF9GWkd2T0ZiVGFodG9KeEpSd2wyQUtmQ2RqNjRyWDdWTzYtQUpldHNXNjVLeGVVRjI1RHpiYzlWQWZOQ0VLUmdHZ3VybkpkejBxMGwycFdJOEhEZVJpdjhZVlA5XzdnSVFYa1BpdGNPYzRyQmZzODRISUlqSktZZ05BNVJjWTE3bTJMdlMzZEVSbzl3N1JEYklkYkJfR0xYT3d2dDdVaXNPVHE4OFE?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-15"
+  },
+  {
+   "id": 231,
+   "title": "Blue Machines AI, Karnavati University – launch India's first FDE lab",
+   "org": "Blue Machines AI / Karnavati University",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Manufacturing",
+   "status": "Production",
+   "city": "Mumbai",
+   "country": "IN",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch India's first FDE lab – via TechGig",
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU0tBTVZEdkUwSGgySVQxS2E3M2JfU01XREtwa1ZtZXA0VlZZYXgyMTd0VmNnMUlqLXA2bnozcXhia2Z0NEhUdmk1dDRnYmNJa3BwVVh4T1hZem94anpqcjZ4YzUtNFZXOTVBN0VTX29hN1UzaUVSY3VRai1lSGFZRUJTMU1FMlZSNDlyQUozSlZhZEtQQkgzX3ZvbTNFSlBzQ3RHZ24yN1VPUFVKQVJiMdIBtgFBVV95cUxOWTlsNXhNU0p4ZjBldElSUnc0UkVUUmFfY2dtbTVzWTVyQ3QzRGRGQTltZlhtRjlPVHloaU04TVZUazVzb2VJcW9URDcwMG44dHY2RmUwcmJfNHM3MFJFcXRLbEJlNktUb3lWeE96MW1JbmI5Tk5IbUpQMDFVS25SblB0TFJPQi0tZmxlQU9XaDRTa3djUTc0TXdRMGR4alhsZjdEdlBQajVYXzFGLW1XZWJpdzFzQQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-15"
+  },
+  {
+   "id": 232,
+   "title": "Nasdaq AxiomSL – launches Agentic AI to Slash Regulatory Reporting Times by 59%",
+   "org": "Nasdaq AxiomSL",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Agentic AI to Slash Regulatory Reporting Times by 59% – via FF News",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTk5nY0E2YmdjaV9TV0Fabkctd1M4UnhkVlRtbFZaN2VlMEM4UE5BNWxXU0F4bVdDOVRQZ2ZrWlhaaXdqWkxreGgySXRteWtpV2RBcWpEbzFSSUluUWpHMXJncFhUT0dISG5EM2pVeFlYaS1odG9aS1k0c3JOSHl0RjFVX1hTZDM3Y1JCQVpLZzdvTWl0T1I1by1xV2g1a2xLRDFtTS0tMFF3dGhDSGQ0SHRrUQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-15"
+  },
+  {
+   "id": 233,
+   "title": "Douglas Elliman – launches AI transformation with Google Cloud",
+   "org": "Douglas Elliman",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches AI transformation with Google Cloud – via scanx.trade",
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1dtYWdmQW1rVFJSSkFJcGxYWnZrQmNrX0lGTkFSTG9RUHA4M2NjM2ZyT1R1a1FZY2w3Q0k2VG1hQTQ5eXZWa21VeWhDbFJraEN5T1BEeVVCRW9EVms1TXBlY240RnRkX255cWNjeXJRSGlhSFF1Mm4yaDhLbDlHY0ZUU2dmZjQwRktLQTBscWZUdUtSempjcjRiT1Y3Z1BRUi1JbXE2V2dPMG9MMG9jYmZSWnhZY2Jo?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-15"
+  },
+  {
+   "id": 234,
+   "title": "Google – introduces New Agentic Features for Gemini and Gemini Live",
+   "org": "Google",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Introduces New Agentic Features for Gemini and Gemini Live – via CNET",
+   "source": "https://www.cnet.com/tech/services-and-software/google-introduces-new-agentic-features-for-gemini-and-gemini-live/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-15"
   }
  ],
  "journals": [
