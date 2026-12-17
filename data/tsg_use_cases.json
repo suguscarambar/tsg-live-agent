@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -5463,6 +5463,144 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-15"
+  },
+  {
+   "id": 235,
+   "title": "Securitize – launches Three Institutional Tokenized Funds on Injective",
+   "org": "Securitize",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Miami",
+   "country": "US",
+   "lat": 25.7617,
+   "lon": -80.1918,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Three Institutional Tokenized Funds on Injective – via PR Newswire",
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVzd2VWxHZGFobXZBOFRBVm5jenpFa1Q1bGR4Z0o0ZXNIWTlwNml1MmZqeEM5Q3lHSmtuVzZ5QW5LVmVwa2NDVGtoRmdxZE44bmpSMG51VXQ4R1pOSmExQ3JEM2V2anFjVFlQcGtNQndmeFNjZTJ1ZHFISW5MU3lTeGxGOUhkbklTTmxFaUtnWHF1OW9UZTcwYU4wLWxoX1BCWE9JUUl3M1BmNWpaQUtWdENvUXJTUFdtbHdkenAwY1FiQQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-17"
+  },
+  {
+   "id": 236,
+   "title": "WisdomTree – launches Tokenized US Treasury MMF WTGXX on Tempo",
+   "org": "WisdomTree",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Tokenized US Treasury MMF WTGXX on Tempo – via bloomingbit",
+   "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xN2xMV3hWTWdsYThzam1ONnBSQVotaHozS29yWDVLRWl4eXRLZTk5TDQwQkZkZjFTdTQ3NTlqNno1YkxZNXdhTG9oQkgxTi1kMEZDdQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-17"
+  },
+  {
+   "id": 237,
+   "title": "Euroclear, French central bank – launch tokenized debt in $322B market",
+   "org": "Euroclear / French central bank",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Brussels",
+   "country": "BE",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch tokenized debt in $322B market – via TradingView",
+   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUdXNzNOUDI0NURBTXc4UmNSM1F0NFdqY1VaN0lReEhoYlpJY1FwSTA5QWdpN19IRi1WRkRnVU02cmdzaHhfQ01IRUNLM3g3Mnk2WWthc3Bad19BRl95aWxscHlETmtrV0NrT3lRaGVYMHBxcU5jby1oRm54UjVjUHdfYS14dHhOU1h2d3RuXzRYMlViOWdhTThiaUROdkJPTTlreTVlbGVGbHRuZTJrdEplRW8yZU1iaXBHLVBhRE15dlBFOTR4aFFR?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-17"
+  },
+  {
+   "id": 238,
+   "title": "Lloyds Brings Bank Deposits Onchain – settle Fund Trades",
+   "org": "Lloyds Brings Bank Deposits Onchain",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "London",
+   "country": "GB",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Settle Fund Trades – via Cryptonews.net",
+   "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45TldyZ29PQ25YbGltUzQ0enc2Mnc2TEJxcmdPMG8yczh6cmxNSzlrTEpidC1JWi0wV0lONi1US2VSQi1Lb1dfSW9jOFVsSGZua3BBLWVlcF9iSGE0?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-17"
+  },
+  {
+   "id": 239,
+   "title": "Société Générale – adopts EURCV stablecoin for internal treasury operations",
+   "org": "Société Générale",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Paris",
+   "country": "FR",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Adopts EURCV stablecoin for internal treasury operations – via Crypto News",
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjJFX1pyV3dvbTQ2ZTNpT2plWUZLeVNlbDRyNWZybWtKUTVWcGNfdFVDNFEySXVhbnA0VFAxVmlhRk5iUzR6b3h6eUh3bjBQQS1fNHdrN2pPWG9MZURCd05EYUlheWxPcmc2V05oWmxrazYwd2UweVNONHlQWHZvUVpseVp1aURQOHF6X3BjeDRPb3RIVWZTbE1R?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-17"
+  },
+  {
+   "id": 240,
+   "title": "Google – debuts Gemini Titanium, a Restricted Cybersecurity AI Model Distributed Through Wiz",
+   "org": "Google",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Debuts Gemini Titanium, a Restricted Cybersecurity AI Model Distributed Through Wiz – via Security Boulevard",
+   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXhhQjFKVUQ0dGtPcklQWndwLWV6TTRTVTFGbUU2X1lBU1NEd05yRzZTSE9iNC02T3JMUy1XYkdhTXZ5Y0N1UmQwX0F0VmFGc2h1UU1ia2ZMeWp6QTFObFAwU0FsSVFoTEIyMFBkZ2w2QjBjMEtTTG5tMzJ6aGVNSmdaeWt0ajA1S3Jjamo1M2YyZzBmV0xEd0ZyVHhsUjg3Q1JqR3lPMmxGUmMwNkt4ejdOZU56MzQ2U3M3SXk5NFljUWhqRjMw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-17"
   }
  ],
  "journals": [
