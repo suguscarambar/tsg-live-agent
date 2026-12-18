@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -5601,6 +5601,98 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-17"
+  },
+  {
+   "id": 241,
+   "title": "UBS Asset Management – launches Stablecoin Reserve Fund As GENIUS Act Takes Effect",
+   "org": "UBS Asset Management",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Zurich",
+   "country": "CH",
+   "lat": 47.3769,
+   "lon": 8.5417,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Stablecoin Reserve Fund As GENIUS Act Takes Effect – via OneBullEx",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWJKZXZJZ2xoZmNFX1d0N2Q3ekYya2lIY0otSzJmeVdWa1JhZlVDUzVIcXFmazZQN1B6TVFZUTQ5cjM5UE5McHdwLVhfbXQ0YXpRamNoOXNvUk9xOVp2a2pOMXNHcUpPbkJpZzMtVWxUZDZDSVBxcmVKdGdfNzhkNVZhTWpvTXR6clFoUDFzT0ZFcGtnZFEtek92bEJRZ3h1SXZhQ1p6RGV1a2lKZk0tLVdONVJuSExSOXNWTQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-18"
+  },
+  {
+   "id": 242,
+   "title": "France – tokenises €300B Debt Market as Eight Banks Issue",
+   "org": "France",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Paris",
+   "country": "FR",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Tokenises €300B Debt Market as Eight Banks Issue – via Altcoin Buzz",
+   "source": "https://www.altcoinbuzz.io/euroclear-france-tokenised-commercial-paper",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-18"
+  },
+  {
+   "id": 243,
+   "title": "Microsoft boss – issues warning for 2027 as Trump expands AI accord",
+   "org": "Microsoft boss",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Redmond",
+   "country": "US",
+   "lat": 47.674,
+   "lon": -122.1215,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Issues warning for 2027 as Trump expands AI accord – via Newsweek on MSN",
+   "source": "https://www.msn.com/en-us/news/other/microsoft-boss-issues-warning-for-2027-as-trump-expands-ai-accord/ar-AA2jMium",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-18"
+  },
+  {
+   "id": 244,
+   "title": "XtalPi and JW Holdings – launch Exclusive Commercial Partnership to Roll Out Physical AI Laboratories for…",
+   "org": "XtalPi and JW Holdings",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Healthcare",
+   "status": "Production",
+   "city": "Seoul",
+   "country": "KR",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch Exclusive Commercial Partnership to Roll Out Physical AI Laboratories for Pharmaceutical and Materials Discovery in South Korea – via The Malaysian Reserve",
+   "source": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMTVGOHdpaEl0MXdKNGZveDZfUXlvWlo2M3QzWnRGLU5NSEhoZXJoVEVmSmNDZFF2dUExWUw3S0FYX2F4Y200UGlKaS1Vay1IeXFFandoZjFQNkZMTU04WGVnMmkyUV9Ddmh0WlNFaV9Bd19rVnZaMW1BQVU0cDFuSUVUMFEtcTVrLXZaOXNTVTFqU3ByU2FCbXNhVG5HRHFudDROZ2ZHRXVCMWdMWlY1UGFTZndnUzRNLXpiRXZ6dFdnLV9vTXlCSzI4Qk9Way13LV9aaHRnNjRkaHVjWV9GM1Z4SjZEUXlKUW9UYkN6X1JzcWpIMFk3d1NvWlhSc0dwc0puTTVRcGRzOEIxc3cyNW52OWJ1RHdhWUJsTUh5cnFYcmtHM0R0bQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-18"
   }
  ],
  "journals": [
