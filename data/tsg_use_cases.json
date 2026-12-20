@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -5762,6 +5762,52 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-19"
+  },
+  {
+   "id": 248,
+   "title": "Swiss Bank UBS – launches Stablecoin Fund",
+   "org": "Swiss Bank UBS",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Zurich",
+   "country": "CH",
+   "lat": 47.3769,
+   "lon": 8.5417,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Stablecoin Fund – via Baystreet.ca",
+   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUFOMi0tT0FwdGxmYm80ZEdwNWpLYTI5N1U2M0YxbE45bml6NXBncVN5THluVnBUWGZ0NkRET1BYVHJ2c1JEWlR2Ry1TVlRPd1NHTzVjWkFOdFlad2N0eUI5SnJtTXppZGt0MGxyUVQ0XzNpSVdhNnNaOVAtNzAwajRDUGdZU2_SAXpBVV95cUxOdjJrYm5Fdmg4bjV0M2hvUFk2eW1yNkVPYThsV2lrLUpJN0NsaHZyM0kyd1U0eXhNcHktbmx0YXJoSE9qeWxKN1RPa2MzRkJNWTJLaEotcm91MkJNWE80YWJJZmxVeEpVbk1mZlJzWHAzbkpSaU1DQkJ4UQ?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-20"
+  },
+  {
+   "id": 249,
+   "title": "RBLX) plans global – launch of AI game creation tool Build in 2027",
+   "org": "RBLX) plans global",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7069,
+   "lon": -74.0113,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch of AI game creation tool Build in 2027 – via Beinsure",
+   "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM2FybXhDNER3ZGRvbG1ZTE9oYXV4VjcyWUFINVpuMndYZWlKaDJDR1NJcnZ2ZEExV25odk5kYTgtdEt3aEhheTU2WHI0OTdjSFBIRkhZaDlVYVE5UWJ3bl9DcE9VcldqRnAzdU9CTzVMUk9STDYyN0xGMDh2SzNnbFg2WXg?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-20"
   }
  ],
  "journals": [
