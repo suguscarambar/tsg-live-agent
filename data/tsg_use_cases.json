@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -5808,6 +5808,75 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-20"
+  },
+  {
+   "id": 250,
+   "title": "Kakao Pay – taps Coinbase for a Won Stablecoin It Cannot Yet Issue",
+   "org": "Kakao Pay",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "San Francisco",
+   "country": "US",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Taps Coinbase for a Won Stablecoin It Cannot Yet Issue – via Live Bitcoin News",
+   "source": "https://www.livebitcoinnews.com/kakao-pay-coinbase-won-stablecoin-overseas-payment-rails/",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-21"
+  },
+  {
+   "id": 251,
+   "title": "Weimob – launches Hong Kong AI Business Center to Bridge Mainland Tech Innovation and Global Markets",
+   "org": "Weimob",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lat": 22.3193,
+   "lon": 114.1694,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Hong Kong AI Business Center to Bridge Mainland Tech Innovation and Global Markets – via The Manila Times",
+   "source": "https://www.manilatimes.net/2026/12/21/tmt-newswire/media-outreach-newswire/weimob-launches-hong-kong-ai-business-center-to-bridge-mainland-tech-innovation-and-global-markets/2495196",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-21"
+  },
+  {
+   "id": 252,
+   "title": "Google Research – introduces Model Specializer to Automate Agentic AI Fine-Tuning",
+   "org": "Google Research",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Public Sector & Research",
+   "status": "Announced",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Introduces Model Specializer to Automate Agentic AI Fine-Tuning – via konsulteer.com",
+   "source": "https://www.konsulteer.com/article/google-research-introduces-model-specializer-to-automate-agentic-ai-fine-tuning",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-21"
   }
  ],
  "journals": [
