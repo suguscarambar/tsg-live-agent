@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -5877,6 +5877,98 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-21"
+  },
+  {
+   "id": 253,
+   "title": "Ripple's 18-Month CBDC – pilot in Georgia: What the Central Bank Learned",
+   "org": "Ripple's 18-Month CBDC",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Pilot",
+   "city": "San Francisco",
+   "country": "US",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Pilot in Georgia: What the Central Bank Learned – via Coinpaper",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmJabVRtVHBMTXJSRUgzY2VvVXlhTG1hRjkyRUNqazNMeFJPdlpQRjF5OWIzZFlYenZKRExnX2F5WVBuUXVqNHYyM3ZuaVp0NFpET2ItVVE0YlljN2ZhVFliWmpJcGFJUUl4ZEhzZXZPZzhTYVFjeW8ySWZYNnJkZ0p2WXpWcnFXQUNGd2JQWEhVOGZraC1DVGlNYXE1dw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-22"
+  },
+  {
+   "id": 254,
+   "title": "LCH – completes tokenised collateral pilots with J.P. Morgan and Euroclear",
+   "org": "LCH",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Pilot",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Completes tokenised collateral pilots with J.P. Morgan and Euroclear – via The Fintech Times",
+   "source": "https://thefintechtimes.com/crypto-digital-assets/lch-completes-tokenised-collateral-pilots-jp-morgan-and-euroclear",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-22"
+  },
+  {
+   "id": 255,
+   "title": "Cognizant – launches Agentic AI Offering for Oracle Finance Teams",
+   "org": "Cognizant",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Austin",
+   "country": "US",
+   "lat": 30.2672,
+   "lon": -97.7431,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Agentic AI Offering for Oracle Finance Teams – via Unite.AI",
+   "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkY5Vm1rc3g0aWhLYjh2V2QyaHF1azV3ekNnQmR6RW5UaGdZNnh1bXRnMHRwZXdSMDVFLTJpZWZLTTczTlhqdDNBN2xFb2xrWU15bVVxRHhCUVlVUVg5TjZWdFAtUlRiX0NzSzdsOXNoZFpMVkVrVzJMTzNlMDVuS19DaXF4ZTlETWlpMVBR?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-22"
+  },
+  {
+   "id": 256,
+   "title": "Accenture – deploys 22 AI agents to boost software productivity",
+   "org": "Accenture",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Dublin",
+   "country": "IE",
+   "lat": 53.3498,
+   "lon": -6.2603,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Deploys 22 AI agents to boost software productivity – via illustrateddailynews",
+   "source": "https://www.illustrateddailynews.com/tech-news/accenture-deploys-22-ai-agents-to-boost-software-productivity-875958",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-22"
   }
  ],
  "journals": [
