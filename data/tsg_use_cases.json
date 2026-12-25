@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -6062,6 +6062,75 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-24"
+  },
+  {
+   "id": 261,
+   "title": "DTCC – expands Tokenization Service Past 100 Eligible Securities in Under Two Months",
+   "org": "DTCC",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "New York",
+   "country": "US",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expands Tokenization Service Past 100 Eligible Securities in Under Two Months – via thetechnews.com",
+   "source": "https://thetechnews.com/story/dtcc-expands-tokenization-service-100-eligible-securities",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-25"
+  },
+  {
+   "id": 262,
+   "title": "Hong Kong, Japan, And Taiwan – launch Live Stablecoin Regimes In 2026",
+   "org": "Hong Kong / Japan / And Taiwan",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Hong Kong",
+   "country": "HK",
+   "lat": 22.3193,
+   "lon": 114.1694,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch Live Stablecoin Regimes In 2026 – via OneBullEx",
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDBRb0w5SkUyMzZaRC1iV2Y1Vno3NmlOT18yc1Q0eUhBeTZZUGpuemgzOG9NOFAzS2Q1OGRBeU9UQXBBdTZYUzJIM2FhU3RxQ0ZNUkJ0T0pPdm9tX2ItTzFKVmJCZWhWYnhQaUJmRzBWenp6VmVaem5nQnp0RloyZ211ZFNyVWVZdG15RVdCUTN0TlJMaERKdzEzcHhkWEhTZjV5TVI4RXY?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-25"
+  },
+  {
+   "id": 263,
+   "title": "Google DeepMind – launches Security Oversight Agent to Prevent Risky AI Actions",
+   "org": "Google DeepMind",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Mountain View",
+   "country": "US",
+   "lat": 37.422,
+   "lon": -122.0841,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Security Oversight Agent to Prevent Risky AI Actions – via konsulteer.com",
+   "source": "https://www.konsulteer.com/article/google-deepmind-launches-security-oversight-agent-to-prevent-risky-ai-actions",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-25"
   }
  ],
  "journals": [
