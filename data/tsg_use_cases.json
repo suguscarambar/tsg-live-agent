@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -6131,6 +6131,75 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-25"
+  },
+  {
+   "id": 264,
+   "title": "SBI Group – launch Public Circulation of Yen Stablecoin JPYSC in January Following Corporate…",
+   "org": "SBI Group",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Tokyo",
+   "country": "JP",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch Public Circulation of Yen Stablecoin JPYSC in January Following Corporate… – via Medium",
+   "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOalk0aThJRnhMUHVXYTJEZTVzcWRySWNlM25FM0dQVENiYm11UVJkQTdJc2FWNE1ORm95VzJEYTFqNGFfZzk0bmVwNG9ydjFWMUlveWJzUDA3UzZKMHR2elN0NFdFaXhULTNscjlVSEtXVXFHQ1ZoNUFxaU51ZkZSWDRMb2xKYXZuY0tJc0JWZkpnd2REU0NOdUhTWXpzRVRTRkp2SjJHLV9wNWdiR2h4dWhlaDFXNEF2MlRoek5RRVJTaXBqMHJKVGlET2V0cTlNZ3JkOVFR?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-26"
+  },
+  {
+   "id": 265,
+   "title": "Japan's SBI – launch Yen-Based Tokenized MMF",
+   "org": "Japan's SBI",
+   "inst": null,
+   "tech": [
+    "RWA"
+   ],
+   "sector": "Finance",
+   "status": "Production",
+   "city": "Tokyo",
+   "country": "JP",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launch Yen-Based Tokenized MMF – via bloomingbit",
+   "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TUkNqRWNTYk5qbHpuVGlTeFdYU0JUbnZaU0RPRnhFc1U0czV0N2tpSXF1RkxxaldKTzEzbDVEUVBxLUVtUGNfTlNfX0g4QVMwUmlIdw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-26"
+  },
+  {
+   "id": 266,
+   "title": "Ripple Partner SBI – taps Ethereum Over XRP Ledger for Jan. 6 Rollout of ¥32.5 Billion Stablecoin",
+   "org": "Ripple Partner SBI",
+   "inst": null,
+   "tech": [
+    "Blockchain"
+   ],
+   "sector": "Finance",
+   "status": "Announced",
+   "city": "San Francisco",
+   "country": "US",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Taps Ethereum Over XRP Ledger for Jan. 6 Rollout of ¥32.5 Billion Stablecoin – via TradingView",
+   "source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSElkX1hDa1pMVTVEd3hpeFJaNHVDMlNXdUJ1R1ZTWldlYW1BbFlQOWJjMk5HZVdMMHhjSlFGUFUxazA1RVI0VmNmTGgwcDByVnctX1M0SVBzY2E1NzZicnR5dlNnek16aXpLdTFlNGxOaWpqVkFxVXNvQzBpZkV0TGl3SEpjQi1qVDVtRUNKYXNCMm5IaGR1WVhRNlNiRFA5TjZXa0lvLVVGVHNxbEZSTVAxRmpZRGIzVDBfQnpSS1hLcU80bXdZZWplZ3QzT3g3eTNpOHNoUnZPQ29zUzdkWUdSdktFZw?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-26"
   }
  ],
  "journals": [
