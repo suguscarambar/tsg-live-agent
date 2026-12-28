@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -6223,6 +6223,29 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-27"
+  },
+  {
+   "id": 268,
+   "title": "Doosan Robotics – unveil AI-powered sanding solution at CES 2027 Nvidia showcase",
+   "org": "Doosan Robotics",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Manufacturing",
+   "status": "Announced",
+   "city": "Santa Clara",
+   "country": "US",
+   "lat": 37.3541,
+   "lon": -121.9552,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Unveil AI-powered sanding solution at CES 2027 Nvidia showcase – via 헤럴드경제",
+   "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1TkNZUk1HYWJna3hDb3RJR0VlSjU2c1l2TWthS0ZUS05BNDVQdk5qZld0M3h3c0Rqbnd5TzkweXV5M0I2LWhOVWNlWVQ1OGpnUUs0bUFB?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-28"
   }
  ],
  "journals": [
