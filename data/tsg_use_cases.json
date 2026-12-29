@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -6246,6 +6246,98 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-28"
+  },
+  {
+   "id": 269,
+   "title": "Saudi Arabia – launches Forward Deployed Engineers Programme to Accelerate Enterprise AI Adoption",
+   "org": "Saudi Arabia",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Production",
+   "city": "Riyadh",
+   "country": "SA",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Launches Forward Deployed Engineers Programme to Accelerate Enterprise AI Adoption – via konsulteer.com",
+   "source": "https://www.konsulteer.com/article/saudi-arabia-launches-forward-deployed-engineers-programme-to-accelerate-enterprise-ai-adoption",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-29"
+  },
+  {
+   "id": 270,
+   "title": "Qualtrics and etisalat UAE – pilot agentic AI for customer feedback",
+   "org": "Qualtrics and etisalat UAE",
+   "inst": null,
+   "tech": [
+    "Agentic"
+   ],
+   "sector": "Cross-industry",
+   "status": "Pilot",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Pilot agentic AI for customer feedback – via Gulf Daily News (Bahrain)",
+   "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fTVlfUHVFLWFSUTZVTzdQc0pXbl9JRG9aa0RKSHEyUEQ0NjNLY2FveXN2Zjk1QWM3WU1DMXRPT1hOSklua2hERDU5dGxNdXJvZzFB?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-29"
+  },
+  {
+   "id": 271,
+   "title": "Aptiv, Nvidia – expand Collaboration for Physical AI",
+   "org": "Aptiv / Nvidia",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Santa Clara",
+   "country": "US",
+   "lat": 37.3541,
+   "lon": -121.9552,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Expand Collaboration for Physical AI – via www.embedded.com",
+   "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YZGcydTg3dlRWLVR2LWJuQkw5Y1FtRTJUazlqcmZJZnI1c2cxNDJ4UmgtM3VodElwazlrZjdxT2QzdG1qUXBULUQ5Vmw5cGxzM3ZzQnNrVXVjcG5KUVhQTHZjOWtETXFBcnpOX3FYY1BzMW9jUUVFME82LU0xem8?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-29"
+  },
+  {
+   "id": 272,
+   "title": "China's Shenzhen Investment Holdings – teams Up With Hikvision and 10 Other Tech Firms to Push AI, Smart Property…",
+   "org": "China's Shenzhen Investment Holdings",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Real Estate",
+   "status": "Announced",
+   "city": "Shanghai",
+   "country": "CN",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Teams Up With Hikvision and 10 Other Tech Firms to Push AI, Smart Property Management – via BigGo Finance",
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fYlZNdDA2ZHotQTByejA2endVTHloVk56S2NvZVVRWGhzTkZTNV8tdUczN3RQanBqRzA2YkFLejVmbWZTa21WZ1BGRlIzdF9XVGNGQWRzWmdJTzYxaVV2WXF1a3NuOG1ZS3RRUXdyUnpXNkJ4VGc?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-29"
   }
  ],
  "journals": [
