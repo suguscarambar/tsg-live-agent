@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -6338,6 +6338,29 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-29"
+  },
+  {
+   "id": 273,
+   "title": "Tencent Cloud AI Gateway – unveils New Version to Govern AI Calls Through a Single Entry Point",
+   "org": "Tencent Cloud AI Gateway",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Announced",
+   "city": "Shenzhen",
+   "country": "CN",
+   "lat": 22.5431,
+   "lon": 114.0579,
+   "date": "2026-12",
+   "year": 2026,
+   "amount": null,
+   "kpi": "Unveils New Version to Govern AI Calls Through a Single Entry Point – via Yahoo Finance",
+   "source": "https://finance.yahoo.com/technology/ai/articles/tencent-cloud-ai-gateway-unveils-050000038.html",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2026-12-30"
   }
  ],
  "journals": [
