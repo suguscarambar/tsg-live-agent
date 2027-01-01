@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -6361,6 +6361,29 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2026-12-30"
+  },
+  {
+   "id": 274,
+   "title": "AI – pilots won't cut it: India's tech firms face pressure to prove real value in 2027",
+   "org": "AI",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Cross-industry",
+   "status": "Pilot",
+   "city": "Mumbai",
+   "country": "IN",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "date": "2027-01",
+   "year": 2027,
+   "amount": null,
+   "kpi": "Pilots won't cut it: India's tech firms face pressure to prove real value in 2027 – via ET CIO",
+   "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWDVoZ2YxN25UUWw3OUtzOGJvSUVLUi1obTdTdmpPUG9lLURmSk5Ea3lmOE9zQ2NIUzJ0bmFVUmI0b2hTNVpmU2hxU0hkV1RNaTRvV3hFQ3VYZktSRzdDUm9BOUFQb3h1bkllT2VvcWJhNlBZLTd3OTJpbUl4X3p6VldWaV9uY3loakozdkljSkU2NHk5QnBMWjQ4ZEpDZXhtUjFoV0IxMXgxNTFsc0duMk1JR2tNNS1mY3h0SnppNzBQTmtybVNUZUhlNVp1VFduN19iUGNoNm43ZjVlNllIRWVfSGIzUlJDalBIOV9ucE5mY2PSAfgBQVVfeXFMUEVfZWZXdGdRR3hRZmpUdVZ3NGZMUXBXYUx3S3ZNYXh4YkVPc2hqYUd0eEh6bUROanhuMS1pdFloVjRvT2VsZnNHMG1wN3ZrQlBMMllKTDIyU3pDQmplVy1OQWlIaVpBUXFITHBQZlRmcHQ0SEYzTFYweEVlX1JrNXJoZk5ZUGcxZWdJWWJ3QVV6anhPakJSVnVQb2hVbFhfektRaXhTN0Z0TkdMQjNYMUNld3RmMHpNN1ZJUGtMQTQtWDdHWkdKREkyVU81a3oxXzZjTlU3VFFza0NueWF4dFFLOUVsYnFpeEMwSERmVnZmc3BYdFhqVHU?oc=5",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2027-01-01"
   }
  ],
  "journals": [
