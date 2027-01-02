@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01",
+ "as_of": "2027-01-02",
  "fx_note": "USD estimates use EUR 1.08, GBP 1.27, CHF 1.13, HKD 0.128, SGD 0.74",
  "cases": [
   {
@@ -6384,6 +6384,29 @@
    "pdf": null,
    "added_by": "daily-agent",
    "added_on": "2027-01-01"
+  },
+  {
+   "id": 275,
+   "title": "China – rolls Out 380 AI Standards and Industrial Pilot Bases While Tightening Defenses Against AI Cyberattacks",
+   "org": "China",
+   "inst": null,
+   "tech": [
+    "AI"
+   ],
+   "sector": "Manufacturing",
+   "status": "Pilot",
+   "city": "Shanghai",
+   "country": "CN",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "date": "2027-01",
+   "year": 2027,
+   "amount": null,
+   "kpi": "Rolls Out 380 AI Standards and Industrial Pilot Bases While Tightening Defenses Against AI Cyberattacks – via China Tech News",
+   "source": "https://www.chinatechnews.com/2027/01/02/136554-china-rolls-out-380-ai-standards-and-industrial-pilot-bases-while-tightening-defenses-against-ai-cyberattacks",
+   "pdf": null,
+   "added_by": "daily-agent",
+   "added_on": "2027-01-02"
   }
  ],
  "journals": [
